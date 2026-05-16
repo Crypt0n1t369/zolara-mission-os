@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Zolara / Mission OS — Coordination for civic and resilience teams</title>
-  <meta name="description" content="Zolara helps civic, volunteer, and resilience teams turn scattered input into clear missions, owners, and evidence." />
-  <meta property="og:title" content="Zolara / Mission OS" />
-  <meta property="og:description" content="Turn scattered input into coordinated action." />
+  <title>Sortium — Turn messy coordination into clear action</title>
+  <meta name="description" content="Sortium helps civic, volunteer, and resilience teams turn messy group input into priorities, missions, owners, and evidence." />
+  <meta property="og:title" content="Sortium" />
+  <meta property="og:description" content="When people want to help, Sortium shows who should do what next." />
   <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#0b1020" />
+  <meta name="theme-color" content="#f6f2ea" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -17,125 +17,162 @@
 <body>
   <main class="page">
     <nav class="nav" aria-label="Landing page navigation">
-      <a class="brand" href="#top" aria-label="Zolara home"><span class="brand-mark">Z</span><span>Zolara / Mission OS</span></a>
+      <a class="brand" href="#top" aria-label="Sortium home"><span class="brand-mark">S</span><span>Sortium</span></a>
       <div class="nav-links">
-        <a href="#how">How it works</a>
-        <a href="#uses">Use cases</a>
-        <a class="button primary" href="mailto:hello@zolara.org?subject=Zolara%20pilot%20request&body=Hi%20Zolara%20team%2C%0A%0AI%20would%20like%20to%20explore%20an%20early%20pilot.%0A%0AName%3A%0AOrganization%20%2F%20group%3A%0AWhat%20we%20are%20coordinating%3A%0AApprox.%20number%20of%20people%20involved%3A%0A">Request a pilot</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#pilot">Pilot</a>
+        <a class="button primary" href="mailto:hello@sortium.io?subject=Sortium%20pilot%20request&body=Hi%20Sortium%20team%2C%0A%0AI%20would%20like%20to%20explore%20an%20early%20pilot.%0A%0AName%3A%0AOrganization%20%2F%20group%3A%0AWhat%20we%20are%20coordinating%3A%0AApprox.%20number%20of%20people%20involved%3A%0A">Request a pilot</a>
       </div>
     </nav>
 
     <section id="top" class="section hero">
       <div class="hero-copy">
-        <p class="kicker">Civic and resilience coordination</p>
-        <h1>Turn scattered input into coordinated action.</h1>
-        <p class="subtitle">Zolara helps civic, volunteer, and resilience teams structure needs, people, resources, and decisions into clear missions, owners, and evidence.</p>
+        <p class="kicker">Action coordination for groups under pressure</p>
+        <h1>When people want to help, Sortium shows who should do what next.</h1>
+        <p class="subtitle">Sortium turns messy messages, needs, offers, and decisions into a clear action plan: priorities, missions, owners, status, and evidence.</p>
         <div class="cta-row">
-          <a class="button primary" href="mailto:hello@zolara.org?subject=Zolara%20pilot%20request&body=Hi%20Zolara%20team%2C%0A%0AI%20would%20like%20to%20explore%20an%20early%20pilot.%0A%0AName%3A%0AOrganization%20%2F%20group%3A%0AWhat%20we%20are%20coordinating%3A%0AApprox.%20number%20of%20people%20involved%3A%0A">Request a pilot</a>
-          <a class="button secondary" href="#how">See how it works</a>
+          <a class="button primary" href="mailto:hello@sortium.io?subject=Sortium%20pilot%20request&body=Hi%20Sortium%20team%2C%0A%0AI%20would%20like%20to%20explore%20an%20early%20pilot.%0A%0AName%3A%0AOrganization%20%2F%20group%3A%0AWhat%20we%20are%20coordinating%3A%0AApprox.%20number%20of%20people%20involved%3A%0A">Request a pilot</a>
+          <a class="button secondary" href="#workflow">See the workflow</a>
         </div>
         <p class="stage-note">Prototype-led pilots opening with civic and community teams in Latvia.</p>
       </div>
 
-      <div class="mission-preview" aria-label="Example mission workflow preview">
-        <div class="preview-header"><span>Mission workflow</span><span class="status">In review</span></div>
-        <div class="signal-card">
-          <span class="label">Signal</span>
-          <strong>Volunteers available this weekend</strong>
-          <p>Multiple people offered help, but availability and roles are scattered across messages.</p>
+      <div class="action-board" aria-label="Example Sortium action board">
+        <div class="board-top"><span>Messy input</span><span>→</span><span>Action plan</span></div>
+        <div class="inbox-stack">
+          <div class="inbox-item amber">“We have 8 people free Saturday.”</div>
+          <div class="inbox-item blue">“Who owns the supply list?”</div>
+          <div class="inbox-item green">“Viskaļi needs help with setup.”</div>
+          <div class="inbox-item muted">“Can someone make the shift plan?”</div>
         </div>
-        <div class="arrow">↓</div>
-        <div class="signal-card mission">
-          <span class="label">Mission</span>
-          <strong>Prepare onboarding shift plan</strong>
-          <div class="meta"><span>Owner assigned</span><span>3 contributors</span><span>Evidence pending</span></div>
+        <div class="sortium-output">
+          <span class="label">Sortium output</span>
+          <h3>Weekend volunteer setup</h3>
+          <div class="mission-row"><strong>Owner</strong><span>Coordinator assigned</span></div>
+          <div class="mission-row"><strong>Contributors</strong><span>8 available, 3 confirmed</span></div>
+          <div class="mission-row"><strong>Next step</strong><span>Create 2-hour shift plan</span></div>
+          <div class="mission-row"><strong>Evidence</strong><span>After-action note pending</span></div>
         </div>
       </div>
     </section>
 
-    <section class="section split">
-      <div>
-        <p class="kicker">Problem</p>
-        <h2>Coordination breaks before action starts.</h2>
-        <p>When needs, volunteers, resources, and decisions live across chats, spreadsheets, meetings, and personal networks, coordinators become the bottleneck.</p>
+    <section class="section before-after">
+      <div class="heading narrow">
+        <p class="kicker">The pain</p>
+        <h2>Most groups do not fail because people do not care.</h2>
+        <p>They fail because coordination becomes manual at the exact moment more people, needs, and decisions appear.</p>
       </div>
-      <div class="problem-grid">
-        <div>Duplicated work</div><div>Unclear ownership</div><div>Slow volunteer activation</div><div>Missed follow-up</div><div>No reliable evidence trail</div>
+      <div class="comparison">
+        <article class="before-card">
+          <span class="label">Before</span>
+          <h3>The coordinator sorts everything by hand</h3>
+          <ul>
+            <li>Offers of help are buried in chats</li>
+            <li>Needs are repeated in different places</li>
+            <li>Decisions happen, then disappear</li>
+            <li>No one is sure who owns the next step</li>
+          </ul>
+        </article>
+        <article class="after-card">
+          <span class="label">With Sortium</span>
+          <h3>The group leaves with an action plan</h3>
+          <ul>
+            <li>Priorities are visible</li>
+            <li>Missions have owners</li>
+            <li>Contributors know where they fit</li>
+            <li>Evidence is captured as work happens</li>
+          </ul>
+        </article>
       </div>
     </section>
 
-    <section id="how" class="section">
+    <section id="workflow" class="section workflow-section">
       <div class="heading">
-        <p class="kicker">How it works</p>
-        <h2>A simple process for moving from signal to mission.</h2>
-        <p>Crisis management is a process: detect signals, understand needs, coordinate resources, assign responsibility, track execution, and learn. Zolara starts with that process in civic and community settings.</p>
+        <p class="kicker">Workflow</p>
+        <h2>Collect the mess. Sort the work. Move.</h2>
+        <p>Sortium uses the same basic process needed in any pressure situation: understand what is happening, decide what matters, assign responsibility, track progress, and learn.</p>
       </div>
-      <div class="process-grid">
-        <article><span>01</span><h3>Capture signals</h3><p>Collect needs, resources, availability, concerns, and local knowledge before they disappear into chats.</p></article>
-        <article><span>02</span><h3>Structure priorities</h3><p>Turn scattered input into themes, gaps, decisions, and possible next actions.</p></article>
-        <article><span>03</span><h3>Create missions</h3><p>Assign owners, contributors, status, blockers, and follow-up so work can move.</p></article>
-        <article><span>04</span><h3>Track evidence</h3><p>Capture progress, proof, feedback, and lessons for reporting and future readiness.</p></article>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="heading"><p class="kicker">Workflow preview</p><h2>From messy input to accountable follow-through.</h2></div>
-      <div class="preview-panels">
-        <article><span class="label">Input synthesis</span><h3>Common themes</h3><ul><li>Volunteer onboarding gap</li><li>Unclear weekend capacity</li><li>Resource list needs update</li></ul></article>
-        <article><span class="label">Mission board</span><h3>Next actions</h3><ul><li>Assign onboarding coordinator</li><li>Create 2-hour shift plan</li><li>Confirm resource owner</li></ul></article>
-        <article><span class="label">Evidence</span><h3>After-action record</h3><ul><li>What was delivered</li><li>Who contributed</li><li>What should improve next</li></ul></article>
+      <div class="workflow-grid">
+        <article><span>01</span><h3>Collect</h3><p>Bring in messages, needs, offers, constraints, and local knowledge from the group.</p></article>
+        <article><span>02</span><h3>Sort</h3><p>Cluster the input into priorities, gaps, decisions, and concrete next actions.</p></article>
+        <article><span>03</span><h3>Assign</h3><p>Turn next actions into missions with owners, contributors, status, and blockers.</p></article>
+        <article><span>04</span><h3>Prove</h3><p>Capture what happened, who contributed, and what should improve next time.</p></article>
       </div>
     </section>
 
-    <section class="section split">
+    <section class="section relief-section">
       <div>
-        <p class="kicker">Who it is for</p>
-        <h2>Built for trusted groups under coordination pressure.</h2>
-        <p>Zolara is for groups that already have people willing to help, but need a better way to organize contribution, responsibility, and follow-through.</p>
+        <p class="kicker">What changes</p>
+        <h2>Less chasing. More leading.</h2>
+        <p>Sortium does not replace the coordinator. It gives the coordinator a shared operating picture so they can spend less time sorting messages and more time moving people into useful roles.</p>
       </div>
-      <div class="tags"><span>NGOs and civic teams</span><span>Volunteer coordinators</span><span>Community spaces</span><span>Leadership chapters</span><span>Resilience initiatives</span><span>Program teams later</span></div>
-    </section>
-
-    <section id="uses" class="section">
-      <div class="heading"><p class="kicker">Use cases</p><h2>Start with low-risk coordination. Build toward readiness.</h2></div>
-      <div class="use-grid"><div>Volunteer onboarding</div><div>Community needs mapping</div><div>Civic initiative planning</div><div>Donation or resource coordination</div><div>Preparedness exercises</div><div>After-action reviews</div><div>Sponsored community missions later</div></div>
-    </section>
-
-    <section class="section formula-section">
-      <p class="kicker">Why different</p>
-      <h2>Not another chat, form, or task board.</h2>
-      <p>Chat moves messages. Forms collect responses. Task boards track work.</p>
-      <div class="formula">input <span>→</span> synthesis <span>→</span> mission <span>→</span> evidence</div>
-      <p>Zolara connects the missing middle: helping a group move from uncertainty to accountable action.</p>
-    </section>
-
-    <section class="section callout">
-      <div>
-        <p class="kicker">Current stage</p>
-        <h2>Now preparing early pilots.</h2>
-        <p>Zolara is in prototype-led validation. We are preparing structured pilots with civic, community, and leadership networks in Latvia.</p>
-        <p>We are looking for groups coordinating volunteers, local initiatives, community resources, resilience activities, or multi-stakeholder projects.</p>
+      <div class="relief-list">
+        <div><strong>Know what matters</strong><span>See the main needs, offers, and blockers in one place.</span></div>
+        <div><strong>Make ownership explicit</strong><span>Every mission has a responsible person and a next step.</span></div>
+        <div><strong>Onboard contributors faster</strong><span>People can see where help is needed and what role fits them.</span></div>
+        <div><strong>Report without rebuilding history</strong><span>Evidence and lessons are captured during the work, not weeks later.</span></div>
       </div>
-      <a class="button primary" href="mailto:hello@zolara.org?subject=Zolara%20pilot%20request&body=Hi%20Zolara%20team%2C%0A%0AI%20would%20like%20to%20explore%20an%20early%20pilot.%0A%0AName%3A%0AOrganization%20%2F%20group%3A%0AWhat%20we%20are%20coordinating%3A%0AApprox.%20number%20of%20people%20involved%3A%0A">Request a pilot</a>
     </section>
 
-    <section class="section future">
+    <section class="section use-section">
+      <div class="heading narrow">
+        <p class="kicker">Where it starts</p>
+        <h2>Start with real coordination problems.</h2>
+        <p>Sortium begins in low-risk civic and community settings where the pain is concrete and the result can be measured.</p>
+      </div>
+      <div class="use-grid">
+        <div>Volunteer onboarding</div>
+        <div>Community needs mapping</div>
+        <div>Donation and resource coordination</div>
+        <div>Civic initiative planning</div>
+        <div>Preparedness exercises</div>
+        <div>After-action reviews</div>
+      </div>
+    </section>
+
+    <section class="section process-angle">
+      <div class="process-copy">
+        <p class="kicker">Why it matters</p>
+        <h2>Crisis management is a process before it is an emergency.</h2>
+        <p>Every serious response depends on the same basics: detect signals, understand needs, coordinate resources, assign responsibility, track execution, and learn. Sortium starts by proving this process in civic and volunteer environments before moving toward higher-trust resilience workflows.</p>
+      </div>
+      <div class="process-line">
+        <span>Signals</span><span>Needs</span><span>Missions</span><span>Owners</span><span>Evidence</span><span>Learning</span>
+      </div>
+    </section>
+
+    <section id="pilot" class="section pilot-section">
       <div class="heading">
+        <p class="kicker">Pilot offer</p>
+        <h2>Bring one messy coordination problem.</h2>
+        <p>We are looking for early pilot groups where coordination is real, messy, and worth improving.</p>
+      </div>
+      <div class="pilot-grid">
+        <article><span class="label">Pilot includes</span><h3>One coordination sprint</h3><p>We help map the inputs, identify priorities, and turn them into missions.</p></article>
+        <article><span class="label">Output</span><h3>Action plan + evidence template</h3><p>The group leaves with owners, next steps, status, and a simple after-action structure.</p></article>
+        <article><span class="label">Measurement</span><h3>Did coordination improve?</h3><p>We measure role clarity, follow-through, contributor activation, and coordinator time saved.</p></article>
+      </div>
+      <div class="center-cta">
+        <a class="button primary" href="mailto:hello@sortium.io?subject=Sortium%20pilot%20request&body=Hi%20Sortium%20team%2C%0A%0AI%20would%20like%20to%20explore%20an%20early%20pilot.%0A%0AName%3A%0AOrganization%20%2F%20group%3A%0AWhat%20we%20are%20coordinating%3A%0AApprox.%20number%20of%20people%20involved%3A%0A">Request a pilot</a>
+      </div>
+    </section>
+
+    <section class="section future-section">
+      <div class="heading narrow">
         <p class="kicker">Future direction</p>
-        <h2>From coordinated missions to transparent deployment.</h2>
-        <p>Once a group can structure missions and evidence, sponsors and funders can support concrete work with more confidence.</p>
+        <h2>Once missions are clear, resources can follow.</h2>
+        <p>Over time, the same mission-and-evidence layer can help sponsors and funders support concrete work with more confidence: why a mission was chosen, who owns it, what was delivered, and what was learned.</p>
       </div>
-      <div class="tags"><span>why a mission was chosen</span><span>who owns it</span><span>what resources were allocated</span><span>what was delivered</span><span>what evidence exists</span><span>what was learned</span></div>
     </section>
 
     <section class="section final">
-      <h2>Have a group that needs better coordination?</h2>
-      <p>We are looking for early pilot groups where coordination is real, messy, and worth improving.</p>
-      <a class="button primary" href="mailto:hello@zolara.org?subject=Zolara%20pilot%20request&body=Hi%20Zolara%20team%2C%0A%0AI%20would%20like%20to%20explore%20an%20early%20pilot.%0A%0AName%3A%0AOrganization%20%2F%20group%3A%0AWhat%20we%20are%20coordinating%3A%0AApprox.%20number%20of%20people%20involved%3A%0A">Request a pilot</a>
+      <h2>Have a group stuck in coordination chaos?</h2>
+      <p>Start with one real problem. We’ll help turn it into missions, owners, and a first action report.</p>
+      <a class="button primary" href="mailto:hello@sortium.io?subject=Sortium%20pilot%20request&body=Hi%20Sortium%20team%2C%0A%0AI%20would%20like%20to%20explore%20an%20early%20pilot.%0A%0AName%3A%0AOrganization%20%2F%20group%3A%0AWhat%20we%20are%20coordinating%3A%0AApprox.%20number%20of%20people%20involved%3A%0A">Request a pilot</a>
     </section>
 
     <footer class="footer">
-      <p>Zolara is currently in prototype-led validation. It is designed for civic and resilience coordination pilots and is not an emergency dispatch or command system.</p>
+      <p>Sortium is currently in prototype-led validation. It is designed for civic and resilience coordination pilots and is not an emergency dispatch or command system.</p>
     </footer>
   </main>
 </body>
